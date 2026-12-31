@@ -1,0 +1,14 @@
+{
+  "name": "scholarcal-plugins",
+  "owner": {
+    "name": "ScholarCal"
+  },
+  "plugins": [
+    {
+      "name": "scholarcal",
+      "source": "./plugins/scholarcal",
+      "description": "Check today’s calendar, find an open time and schedule events after confirmation."
+    }
+  ],
+  "description": "Calendar tools for ScholarCal."
+}

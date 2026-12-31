@@ -1,0 +1,21 @@
+{
+  "name": "scholarcal",
+  "version": "0.1.0",
+  "description": "Check today’s calendar, find an open time and schedule events after confirmation.",
+  "author": {
+    "name": "ScholarCal",
+    "url": "https://scholarcal.com"
+  },
+  "homepage": "https://scholarcal.com",
+  "repository": "https://github.com/ScholarCal/scholarcal-mcp",
+  "license": "MIT",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "ScholarCal API key",
+      "description": "Paste your key from ScholarCal Settings → API Keys without the Bearer prefix. Start with agent:read.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}
