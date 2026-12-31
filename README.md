@@ -12,6 +12,10 @@ and notes. Every tool calls ScholarCal's public REST API
 > `npx -y @scholarcal/mcp`, or connect through the hosted endpoint below
 > (nothing to install).
 
+## Claude Code
+
+[Install the ScholarCal plugin](plugins/scholarcal/README.md) to check today, find time or schedule an event.
+
 ## Connecting an agent
 
 Two ways to give an AI agent ScholarCal tools. Both use the same tool

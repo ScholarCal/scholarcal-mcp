@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "scholarcal": {
+      "type": "http",
+      "url": "https://scholarcal.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}
